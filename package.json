@@ -5,7 +5,8 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "cross-env NODE_ENV=development nodemon index.js",
+    "start": "cross-env NODE_ENV=development node .",
+    "dev": "cross-env NODE_ENV=development nodemon index.js",
     "set-commands": "cross-env NODE_ENV=development node deploy-commands.js"
   },
   "keywords": [],
@@ -27,5 +28,8 @@
     "cross-env": "^7.0.3",
     "dotenv": "^10.0.0",
     "nodemon": "^2.0.15"
+  },
+  "engines": {
+    "node": "16.13.1"
   }
 }
