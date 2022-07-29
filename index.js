@@ -1,8 +1,5 @@
 const fs = require("fs");
 const { Client, Collection, Intents } = require("discord.js");
-const { REST } = require("@discordjs/rest");
-const { Routes } = require("discord-api-types/v9");
-
 
 if (process.env.NODE_ENV === "development") require("dotenv").config();
 
@@ -20,13 +17,6 @@ for (const file of commandFiles) {
 
   client.commands.set(command.data.name, command);
 }
-
-const rest = new REST({ version: "9" }).setToken(process.env.DISCORD_BOT_TOKEN);
-
-rest
-  .put(Routes.applicationGuildCommands(process.env.DISCORD_CLIENT_ID, process.env.DISCORD_GUILD_ID), { body: commands })
-  .then(() => console.log("Successfully registered application commands."))
-  .catch(console.error);
 
 client.once("ready", (ev) => console.log(`${ev.user.username}#${ev.user.discriminator} is ready!`));
 

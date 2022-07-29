@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "cross-env NODE_ENV=development node .",
+    "start": "cross-env NODE_ENV=development node . && node deploy-commands.js",
     "dev": "cross-env NODE_ENV=development nodemon index.js",
     "set-commands": "cross-env NODE_ENV=development node deploy-commands.js"
   },
