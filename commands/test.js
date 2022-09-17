@@ -9,8 +9,6 @@ module.exports = {
       return option.setName("mode").setDescription("Dice to roll (in format YdX)");
     }),
   async execute(interaction) {
-    const isDm = await isUserDm(interaction.user.id, interaction.channelId);
-
     return interaction.reply(`Testing stuff! 🤖`);
   },
 };
