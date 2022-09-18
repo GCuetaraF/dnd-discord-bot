@@ -1,5 +1,4 @@
 const { SlashCommandBuilder } = require("@discordjs/builders");
-const { isUserDm } = require("../db/controllers/user");
 
 module.exports = {
   data: new SlashCommandBuilder()
